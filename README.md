@@ -4,7 +4,6 @@ A fully autonomous drone system that uses computer vision for precision landing 
 
 ![Project Status](https://img.shields.io/badge/status-working-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.10-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
