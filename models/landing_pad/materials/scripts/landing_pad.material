@@ -1,0 +1,14 @@
+material LandingPad/Marker
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture marker_0.png
+        filtering trilinear
+      }
+    }
+  }
+}
